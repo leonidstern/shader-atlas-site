@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shader Atlas · Studies in motion</title>
-<meta name="description" content="Explore 141 mathematical shader studies and 12 effects for typography, photography and SVGs.">
+<meta name="description" content="Explore 144 mathematical shader studies and 12 effects for typography, photography and SVGs.">
 <style>
 *{box-sizing:border-box}body{margin:0 auto;max-width:1460px;padding:0 5%;font:16px/1.5 system-ui,sans-serif;letter-spacing:-.02em;color:#1b1b1d;background:#f7f7f4}a{color:inherit;text-decoration:none}
 header,footer,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:14px}
@@ -12,7 +12,7 @@ button{color:inherit;background:#eaeae6;border:0;border-radius:22px;padding:11px
 h1{font-size:clamp(54px,7vw,107px);line-height:1;letter-spacing:-.082em;font-weight:560;margin:0}h1 i{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.065em;color:#4739f9}
 .hero{margin:clamp(32px,5vw,75px) 0 42px}.hero p{margin:20px 0 0;color:#61615d;font-size:clamp(16px,1.35vw,22px);max-width:620px;line-height:1.42;letter-spacing:-.03em}
 .pair{display:grid;grid-template-columns:1.13fr 1fr;gap:2.5vw}.frame{border-radius:24px;padding:5px;background:#e6e6e1;box-shadow:0 10px 24px #14172e09}.art{border-radius:19px;overflow:hidden;background:#07070c;position:relative;aspect-ratio:1.78}.second .art{aspect-ratio:1.575}
-video{position:absolute;width:100%;height:auto;top:-16%;left:0;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-origin:50% 24%}.second video{top:-14%}
+video{position:absolute;width:100%;height:100%;object-fit:cover;top:0;left:0;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-origin:center}
 .card:hover video{transform:scale(1.035)}.card:hover .arrow{color:white;background:#443aff;transform:rotate(-25deg)}
 .arrow{border-radius:50%;width:43px;height:43px;background:#eaeae6;display:grid;place-items:center;transition:transform .4s,background .25s,color .25s;font-size:22px;flex-shrink:0}
 h2{font-size:clamp(25px,2.4vw,36px);line-height:1.15;font-weight:560;letter-spacing:-.055em;margin:0 0 7px}.line{padding:21px 4px 0}.line p{margin:0;color:#666661;font-size:15px}
@@ -21,12 +21,13 @@ h2{font-size:clamp(25px,2.4vw,36px);line-height:1.15;font-weight:560;letter-spac
 </style></head>
 <body><header><b><svg viewBox="0 0 32 32" fill="currentColor"><path d="M0 25 9 4h7L7 25zm9 3L19 4h7L16 28zm10 0 9-21 4 7-6 14z"/></svg>Shader Atlas</b>
 <nav><a href="#films">Videos</a><button type="button" id="motion">Play previews</button></nav></header>
-<main><div class="hero"><h1>Studies in <i>motion</i></h1><p>Explore the math behind 141 animated shaders or try 12 effects on your own type, photos and vector artwork.</p></div>
+<main><div class="hero"><h1>Studies in <i>motion</i></h1><p>Explore the math behind 144 animated shaders or try 12 effects on your own type, photos and vector artwork.</p></div>
 <div class="pair">
-<a class="card" href="research.html"><div class="frame"><div class="art"><video muted playsinline preload="none" poster="research.jpg" data-src="Series-141.mp4" data-end="4.92"></video></div></div><div class="line"><div><h2>Research Atlas</h2><p>Explore the studies, compare methods and read the papers.</p></div><span class="arrow">→</span></div></a>
-<a class="card second" href="form.html"><div class="frame"><div class="art"><video muted playsinline preload="none" poster="form.jpg" data-src="Form-Atlas.mp4" data-end="3.92"></video></div></div><div class="line"><div><h2>Form Atlas</h2><p>Try a shader on your artwork and save a frame.</p></div><span class="arrow">→</span></div></a>
+<a class="card" href="research.html"><div class="frame"><div class="art"><video muted playsinline preload="none" poster="research.jpg" data-src="research.mp4" data-end="4.92"></video></div></div><div class="line"><div><h2>Research Atlas</h2><p>Explore the studies, compare methods and read the papers.</p></div><span class="arrow">→</span></div></a>
+<a class="card second" href="form.html"><div class="frame"><div class="art"><video muted playsinline preload="none" poster="form.jpg" data-src="form.mp4" data-end="4.92"></video></div></div><div class="line"><div><h2>Form Atlas</h2><p>Try a shader on your artwork and save a frame.</p></div><span class="arrow">→</span></div></a>
 </div>
 <section class="list" id="films"><h2>Watch without WebGPU</h2>
+<a href="Trio.mp4">Studies 142–144<span>0:18 · 5.2 MB</span> ↗</a>
 <a href="Form-Atlas.mp4">Text, image and vector<span>0:48 · 6.8 MB</span> ↗</a>
 <a href="Series-141.mp4">Studies 112–141<span>1:15 · 8.5 MB</span> ↗</a>
 <a href="Thirty-mobile.mp4">Studies 82–111<span>1:15 · 8.6 MB</span> ↗</a>
